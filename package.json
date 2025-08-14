@@ -1,0 +1,20 @@
+{
+    "name": "openprotocol_javascript",
+    "version": "1.0.0",
+    "main": "testProtocol.js",
+    "scripts": {
+      "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+      "body-parser": "^1.20.3",
+      "express": "^4.21.2",
+      "mqtt": "^5.10.3",
+      "node-opcua": "^2.144.0",
+      "node-open-protocol": "^1.1.1"
+    }
+  }
+  

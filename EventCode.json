@@ -1,0 +1,1388 @@
+[
+    {
+        "Codigo": "1000",
+        "Tipo": "Info",
+        "Nombre": "Controlador iniciado",
+        "Descripción": "El controlador se pone en marcha.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Codigo": "1001",
+        "Tipo": "Advertencia",
+        "Nombre": "Actualizado el número de serie del controlador",
+        "Descripción": "Generado en el arranque si el número de serie de la caja de la placa IT (número de serie del controlador) no coincide con el número de serie de la caja de la placa AUX. La placa AUX se considera una gira que no se puede sustituir in situ. El controlador se reinicia cuando se actualiza el número de serie.",
+        "Procedimiento": "Cambie la placa TI o la caja."
+    },
+    {
+        "Codigo": "1010",
+        "Tipo": "Info",
+        "Nombre": "Herramienta conectada",
+        "Descripción": "Se conecta una herramienta.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Codigo": "1011",
+        "Tipo": "Info",
+        "Nombre": "Herramienta desconectada",
+        "Descripción": "Se desconecta una herramienta.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Codigo": "1012",
+        "Tipo": "Info",
+        "Nombre": "Conexión de herramienta rechazada",
+        "Descripción": "Herramienta OpenProtocol ha rechazado la conexión del controlador.",
+        "Procedimiento": "Compruebe si hay otro controlador conectado a la herramienta."
+    },
+    {
+        "Codigo": "2000",
+        "Tipo": "Advertencia",
+        "Nombre": "Batería baja",
+        "Descripción": "",
+        "Procedimiento": "Sustituir la batería."
+    },
+    {
+        "Codigo": "2001",
+        "Tipo": "Advertencia",
+        "Nombre": "Batería vacía",
+        "Descripción": "",
+        "Procedimiento": "Sustituir la batería."
+    },
+    {
+        "Codigo": "2002",
+        "Tipo": "Advertencia",
+        "Nombre": "Estado de la batería de la herramienta baja",
+        "Descripción": "Detectado problema de salud de la batería de la herramienta SRB o TBP.",
+        "Procedimiento": "Sustituya la batería"
+    },
+    {
+        "Código": "2004",
+        "Evento": "Advertencia",
+        "Nombre": "La herramienta no es del tipo preferido",
+        "Descripción": "La herramienta se ha sustituido con una herramienta con un par máximo de herramienta distinto.",
+        "Procedimiento": "Cambiar herramienta"
+    },
+    {
+        "Código": "2006",
+        "Evento": "Advertencia",
+        "Nombre": "Nivel de carga bajo de la batería auxiliar de la herramienta",
+        "Descripción": "El rendimiento de la batería auxiliar en la herramienta es demasiado bajo.",
+        "Procedimiento": "Debería sustituir la batería auxiliar."
+    },
+    {
+        "Código": "2007",
+        "Evento": "Advertencia",
+        "Nombre": "Falta la batería auxiliar de la herramienta",
+        "Descripción": "Falta la batería auxiliar de la herramienta SRB o TBP.",
+        "Procedimiento": "Insertar batería"
+    },
+    {
+        "Código": "2008",
+        "Evento": "Advertencia",
+        "Nombre": "Error de batería auxiliar de la herramienta",
+        "Descripción": "Error detectado en la batería auxiliar de la herramienta SRB o TBP.",
+        "Procedimiento": "Sustituya la batería"
+    },
+    {
+        "Código": "2009",
+        "Evento": "Advertencia",
+        "Nombre": "Tensión de la batería auxiliar bajo",
+        "Descripción": "La batería auxiliar del controlador está casi agotada.",
+        "Procedimiento": "Sustituya la batería"
+    },
+    {
+        "Código": "2010",
+        "Evento": "Error",
+        "Nombre": "Error de coincidencia versión software herramienta",
+        "Descripción": "Las versiones de software de la herramienta y el controlador no son compatibles.",
+        "Procedimiento": "Revisar herramienta - actualizar software de la herramienta."
+    },
+    {
+        "Código": "2012",
+        "Evento": "Advertencia",
+        "Nombre": "Pérdida en comunicación de herramienta",
+        "Descripción": "La comunicación entre la herramienta y el controlador se ha interrumpido.",
+        "Procedimiento": "Recolocar la antena."
+    },
+    {
+        "Código": "2013",
+        "Evento": "Advertencia",
+        "Nombre": "Posición ilegal del anillo",
+        "Descripción": "El conmutador de dirección de la herramienta está en una posición errónea.",
+        "Procedimiento": "Si ocurre frecuentemente - revise la herramienta."
+    },
+    {
+        "Código": "2014",
+        "Evento": "Advertencia",
+        "Nombre": "Herramienta sobrecalentada",
+        "Descripción": "Herramienta sobrecalentada. Solo herramientas SRB y TBP.",
+        "Procedimiento": "Permitir que la herramienta se enfríe"
+    },
+    {
+        "Código": "2015",
+        "Evento": "Error",
+        "Nombre": "Error en el sensor de temperatura de la herramienta",
+        "Descripción": "Solo herramientas SRB y TBP.",
+        "Procedimiento": "Herramienta de servicio."
+    },
+    {
+        "Código": "2016",
+        "Evento": "Advertencia",
+        "Nombre": "Sobrecalentamiento de la unidad de impulsos de la herramienta",
+        "Descripción": "Unidad de impulsos de la herramienta SRB o TBP sobrecalentada. La herramienta no está bloqueada pero la advertencia se muestra al arrancar la herramienta mientras la temperatura de la unidad de impulsos esté por encima del umbral.",
+        "Procedimiento": "Permitir que la herramienta se enfríe."
+    },
+    {
+        "Código": "2019",
+        "Evento": "Advertencia",
+        "Nombre": "La herramienta no pudo arrancar el motor",
+        "Descripción": "Para herramientas SRB y TBP. Fallo en el motor de la herramienta.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "2020",
+        "Evento": "Advertencia",
+        "Nombre": "La herramienta requiere el ajuste del motor",
+        "Descripción": "La herramienta requiere el ajuste del motor.",
+        "Procedimiento": "Realice el ajuste del motor."
+    },
+    {
+        "Codigo": "2021",
+        "Evento": "Advertencia",
+        "Nombre": "Fallo de ajuste del motor",
+        "Descripcion": "Fallo de ajuste del motor.",
+        "Procedimiento": "Realice el ajuste del motor o realice el servicio de la herramienta."
+    },
+    {
+        "Codigo": "2022",
+        "Evento": "Info",
+        "Nombre": "Ajuste del motor finalizado",
+        "Descripcion": "Ajuste del motor finalizado.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Codigo": "2023",
+        "Evento": "Advertencia",
+        "Nombre": "La herramienta requiere ajuste de boca abierta.",
+        "Descripcion": "La herramienta requiere ajuste de boca abierta.",
+        "Procedimiento": "Realice el ajuste de boca abierta."
+    },
+    {
+        "Codigo": "2024",
+        "Evento": "Advertencia",
+        "Nombre": "Fallo de ajuste de boca abierta",
+        "Descripcion": "Fallo de ajuste de boca abierta.",
+        "Procedimiento": "Intente realizar el ajuste de boca abierta una vez más. Si vuelve a fallar, realice el servicio de la herramienta."
+    },
+    {
+        "Codigo": "2025",
+        "Evento": "Info",
+        "Nombre": "Ajuste de boca abierta correcto",
+        "Descripcion": "Ajuste de boca abierta correcto.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Codigo": "2026",
+        "Evento": "Advertencia",
+        "Nombre": "Fallo de posición de boca abierta",
+        "Descripcion": "Fallo de posición de boca abierta.",
+        "Procedimiento": "Pulse de nuevo el gatillo y espere a que finalice el posicionamiento. Si vuelve a fallar, realice el servicio de la herramienta."
+    },
+    {
+        "Codigo": "2027",
+        "Evento": "Advertencia",
+        "Nombre": "Uso limitado a causa de temperatura alta de la herramienta",
+        "Descripcion": "Se ha alcanzado el límite de temperatura. Se ha interrumpido el apriete para reducir el riesgo de apagado de la herramienta por sobrecalentamiento.",
+        "Procedimiento": "Espere a que descienda la temperatura de la herramienta."
+    },
+    {
+        "Codigo": "2030",
+        "Evento": "Error",
+        "Nombre": "Fallo de memoria de herramienta, cambie la herramienta",
+        "Descripcion": "Memoria de herramienta corrupta.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Codigo": "2031",
+        "Evento": "Error",
+        "Nombre": "Memoria de accesorios de herramienta corrupta",
+        "Descripcion": "Memoria de accesorios de herramienta corrupta.",
+        "Procedimiento": "Realice el mantenimiento del accesorio de la herramienta."
+    },
+    {
+        "Codigo": "2040",
+        "Evento": "Error",
+        "Nombre": "Fallo de calibración",
+        "Descripcion": "",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "2041",
+        "Evento": "Error",
+        "Nombre": "Error transductor de par",
+        "Descripcion": "Se generará en el error de calibración o si la herramienta informa de un error de transductor.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Codigo": "2042",
+        "Evento": "Error",
+        "Nombre": "Error de transductor de ángulo",
+        "Descripcion": "",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2043",
+        "Evento": "Error",
+        "Nombre": "Error pérdida a tierra de herramienta",
+        "Descripción": "Error pérdida a tierra de herramienta",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2044",
+        "Evento": "Info",
+        "Nombre": "Intervalo de mantenimiento herramienta vencido",
+        "Descripción": "Indica que es necesario revisar la herramienta. Activado cuando el número de aprietes se ha excedido.",
+        "Procedimiento": "Realice la revisión de la herramienta."
+    },
+    {
+        "Código": "2045",
+        "Evento": "Advertencia",
+        "Nombre": "Datos de calibración de herramienta no válidos",
+        "Descripción": "Si la validación de los datos de calibración falla.",
+        "Procedimiento": "Herramienta de servicio."
+    },
+    {
+        "Código": "2046",
+        "Evento": "Info",
+        "Nombre": "Herramienta, la fecha de siguiente calibración ha pasado",
+        "Descripción": "Indica que es necesario calibrar la herramienta. Se activa cuando se acciona la alarma de calibración en la configuración y la fecha actual es posterior a la de la próxima fecha de calibración.",
+        "Procedimiento": "Herramienta de servicio."
+    },
+    {
+        "Código": "2047",
+        "Evento": "Info",
+        "Nombre": "Actualización automática de la suma de comprobación de datos de servicio",
+        "Descripción": "Indica que la suma de comprobación de los datos de servicio se ha actualizado automáticamente.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Código": "2048",
+        "Evento": "Info",
+        "Nombre": "Valor de calibración de herramienta actualizado por el dispositivo QA",
+        "Descripción": "La calibración de herramienta se ha actualizado al realizar una calibración con un dispositivo QA.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "2050",
+        "Evento": "Error",
+        "Nombre": "Archivo de parámetros de herramienta no compatible",
+        "Descripción": "Faltan parámetros necesarios de la herramienta.",
+        "Procedimiento": "Actualice los parámetros de la herramienta."
+    },
+    {
+        "Código": "2060",
+        "Evento": "Info",
+        "Nombre": "Comportamiento inesperado del gatillo",
+        "Descripción": "Se utiliza para evitar el arranque de la herramienta si el accesorio está conectado.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Código": "2071",
+        "Evento": "Error",
+        "Nombre": "Memoria de herramienta corrompida",
+        "Descripción": "El descriptor de la herramienta está dañado",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2072",
+        "Evento": "Info",
+        "Nombre": "Dispositivo desconocido conectado",
+        "Descripción": "",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "2073",
+        "Evento": "Advertencia",
+        "Nombre": "Fallo supervisión gatillo de herramienta",
+        "Descripción": "Fallo del canal HW. Discordancia entre hardware y software del gatillo de la herramienta.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "2074",
+        "Evento": "Advertencia",
+        "Nombre": "Fallo en la placa del indicador de herramienta",
+        "Descripción": "Fallo en la placa del indicador de herramienta.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2075",
+        "Evento": "Advertencia",
+        "Nombre": "Fallo de tensión en ventilador de herramienta",
+        "Descripción": "Fallo de tensión en ventilador de herramienta.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2076",
+        "Evento": "Advertencia",
+        "Nombre": "Fallo de tensión en bus acceso no de herramienta",
+        "Descripción": "Fallo de tensión en bus acceso no de herramienta.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2077",
+        "Evento": "Advertencia",
+        "Nombre": "Error en el sensor de gatillo de la herramienta",
+        "Descripción": "Error en el sensor de gatillo de la herramienta.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2078",
+        "Evento": "Info",
+        "Nombre": "Programa de apriete de la herramienta actualizado",
+        "Descripción": "Herramienta bloqueada debido a actualización de programa de apriete.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "2079",
+        "Evento": "Error",
+        "Nombre": "Cable de la herramienta no soportado",
+        "Descripción": "El cable de la herramienta está dañado El chip del cable no responde o está dañado.",
+        "Procedimiento": "Cambiar el cable."
+    },
+    {
+        "Código": "2080",
+        "Evento": "Error",
+        "Nombre": "Fallo de la batería de la herramienta",
+        "Descripción": "Tensión de CC demasiado baja o demasiado alta. Fallo de la batería.",
+        "Procedimiento": "Contacte con el representante de Atlas Copco y envíe la batería a Atlas Copco (no la reutilice)."
+    },
+    {
+        "Código": "2081",
+        "Evento": "Error",
+        "Nombre": "Alcanzado límite de corriente de la herramienta",
+        "Descripción": "Se ha alcanzado el límite actual y se desactiva el accionamiento.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2082",
+        "Evento": "Error",
+        "Nombre": "Error de medición de corriente de la herramienta",
+        "Descripción": "Error en la medición de la corriente. La corriente no puede medirse con un resultado fiable.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2083",
+        "Evento": "Error",
+        "Nombre": "Error interno de la herramienta",
+        "Descripción": "Varios errores internos de hardware para STB.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2084",
+        "Evento": "Error",
+        "Nombre": "Error del software interno de la herramienta",
+        "Descripción": "Varios errores internos de software para STB.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Código": "2085",
+        "Evento": "Error",
+        "Nombre": "Error RBU herramienta",
+        "Descripción": "El software de la herramienta ha detectado un error de RBU.",
+        "Procedimiento": "Compruebe que la RBU está conectada correctamente. Si el error sigue presente, revise la herramienta."
+    },
+    {
+        "Código": "2086",
+        "Evento": "Error",
+        "Nombre": "Herramienta ahogada",
+        "Descripción": "El motor de la herramienta se ahoga.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta."
+    },
+    {
+        "Codigo": "2087",
+        "Tipo": "Advertencia",
+        "Nombre": "Corriente del motor de la herramienta alta",
+        "Descripción": "Se ha excedido el límite de corriente del motor de la herramienta SRB o TBP y la herramienta se ha bloqueado. La herramienta entrará en modo a prueba de fallos.",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "2088",
+        "Tipo": "Advertencia",
+        "Nombre": "Corriente de la batería de la herramienta alta",
+        "Descripción": "La corriente de la batería de la herramienta SRB o TBP es demasiado alta.",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "2089",
+        "Tipo": "Advertencia",
+        "Nombre": "Tensión del accionamiento de la herramienta baja",
+        "Descripción": "La tensión de accionamiento de la herramienta SRB o TBP está por debajo del límite de tensión inferior monitorizado.",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "2090",
+        "Tipo": "Advertencia",
+        "Nombre": "Tensión del accionamiento de la herramienta alta",
+        "Descripción": "La tensión de accionamiento de la herramienta SRB o TBP está por encima del límite de tensión superior monitorizado.",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "2091",
+        "Tipo": "Advertencia",
+        "Nombre": "Error de placa principal de la herramienta",
+        "Descripción": "Error interno del panel principal de la herramienta SRB o TBP.",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "2092",
+        "Tipo": "Advertencia",
+        "Nombre": "Error de módulo de herramienta eléctrica",
+        "Descripción": "Error interno del módulo de energía de la herramienta SRB o TBP.",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "2093",
+        "Tipo": "Advertencia",
+        "Nombre": "Nivel de aceite de la unidad de impulsos bajo",
+        "Descripción": "El nivel de aceite de la herramienta de impulsos conectada es bajo.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta"
+    },
+    {
+        "Codigo": "2094",
+        "Tipo": "Advertencia",
+        "Nombre": "Nivel de aceite de la unidad de impulsos vacío",
+        "Descripción": "El nivel de aceite de la herramienta de impulsos conectada es inferior al nivel operativo requerido.",
+        "Procedimiento": "Realice el mantenimiento de la herramienta"
+    },
+    {
+        "Codigo": "2095",
+        "Tipo": "Advertencia",
+        "Nombre": "Comunicación perdida con la batería de la herramienta",
+        "Descripción": "Se ha perdido la comunicación de la herramienta SRB o TBP con la batería.",
+        "Procedimiento": "Compruebe que la batería está bien asentada. Si no, cambie la batería."
+    },
+    {
+        "Codigo": "2096",
+        "Tipo": "Error",
+        "Nombre": "Error de coincidencia versión software de batería de herramientas",
+        "Descripción": "Software de batería de herramienta SRB o TBP no compatible con software de herramienta.",
+        "Procedimiento": "Actualizar el software."
+    },
+    {
+        "Codigo": "2100",
+        "Tipo": "Info",
+        "Nombre": "Se ha retirado el STWrench smartHead",
+        "Descripción": "Se ha retirado el smartHEAD de la llave ST.",
+        "Procedimiento": "Vuelva a conectar el smartHEAD y reinicie la herramienta."
+    },
+    {
+        "Codigo": "2101",
+        "Tipo": "Advertencia",
+        "Nombre": "Apriete de llave durante bloqueo",
+        "Descripción": "Se ha realizado un apriete de llave cuando la herramienta se encontraba en estado de bloqueo en el controlador.",
+        "Procedimiento": "Espere a que el estado de la herramienta en el controlador pase a desbloqueado."
+    },
+    {
+        "Codigo": "3000",
+        "Tipo": "Error",
+        "Nombre": "Error interno del software del controlador",
+        "Descripción": "Error de software en el controlador.",
+        "Procedimiento": "Póngase en contacto con el servicio técnico."
+    },
+    {
+        "Codigo": "3001",
+        "Tipo": "Error",
+        "Nombre": "Batería del reloj del controlador agotada",
+        "Descripción": "La batería interna se aproxima al final de su vida.",
+        "Procedimiento": "Sustituya la batería"
+    },
+    {
+        "Codigo": "3010",
+        "Tipo": "Advertencia",
+        "Nombre": "Sobrecalentamiento del sistema",
+        "Descripción": "El controlador está sobrecalentado.",
+        "Procedimiento": "Enfriar."
+    },
+    {
+        "Codigo": "3011",
+        "Tipo": "Advertencia",
+        "Nombre": "Accionamiento sobrecalentado de hardware de controlador",
+        "Descripción": "",
+        "Procedimiento": "Enfriar."
+    },
+    {
+        "Codigo": "3013",
+        "Tipo": "Advertencia",
+        "Nombre": "Uso limitado a causa de temperatura alta de la herramienta",
+        "Descripción": "Se ha alcanzado el límite de temperatura. Se ha interrumpido el apriete para reducir el riesgo de apagado de la herramienta por sobrecalentamiento.",
+        "Procedimiento": "Espere a que descienda la temperatura de la herramienta."
+    },
+    {
+        "Codigo": "3020",
+        "Tipo": "Advertencia",
+        "Nombre": "Fallo de hardware del controlador",
+        "Descripción": "",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "3021",
+        "Tipo": "Advertencia",
+        "Nombre": "Problema de tensión del sistema",
+        "Descripción": "Tensión de CC demasiado baja o demasiado alta.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Codigo": "3030",
+        "Tipo": "Error",
+        "Nombre": "Conflicto de dirección IP con otro nodo de la red",
+        "Descripción": "La dirección de IP establecida está siendo utilizada por otro dispositivo de la misma red.",
+        "Procedimiento": "Cambie la dirección IP de uno de los dispositivos."
+    },
+    {
+        "Codigo": "3031",
+        "Tipo": "Info",
+        "Nombre": "Cable de red desenchufado",
+        "Descripción": "El portador del puerto Factory se ha perdido (cable desconectado).",
+        "Procedimiento": "Compruebe la conexión del cable."
+    },
+    {
+        "Codigo": "3032",
+        "Tipo": "Info",
+        "Nombre": "Sincronización iniciada",
+        "Descripción": "Se ha iniciado la sincronización de la herramienta.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Codigo": "3033",
+        "Tipo": "Info",
+        "Nombre": "Sincronización correcta",
+        "Descripción": "Se ha realizado la sincronización de la herramienta correctamente.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Codigo": "3034",
+        "Tipo": "Error",
+        "Nombre": "Fallo en el emparejamiento: no se ha encontrado herramienta",
+        "Descripción": "El controlador no encontró ninguna herramienta que sincronizar cuando realizó el escaneado de radio.",
+        "Procedimiento": "Coloque la herramienta en modo de sincronización y vuelva a intentarlo."
+    },
+    {
+        "Codigo": "3035",
+        "Tipo": "Error",
+        "Nombre": "No se ha realizado la sincronización, se han detectado varias herramientas",
+        "Descripción": "El controlador encontró más de una herramienta cuando realizó el escaneado de radio.",
+        "Procedimiento": "Asegúrese de que sólo una herramienta se encuentra en modo de sincronización cuando inicie el modo de sincronización del controlador."
+    },
+    {
+        "Código": "3036",
+        "Tipo": "Error",
+        "Nombre": "Sincronización incorrecta: Error de comunicación",
+        "Descripción": "El controlador perdió la conexión, recibió una respuesta inesperada o se acabó el tiempo de espera durante el proceso de sincronización.",
+        "Procedimiento": "Intente volver a realizar la sincronización. Si vuelve a fallar, realice el servicio de la herramienta."
+    },
+    {
+        "Código": "3037",
+        "Tipo": "Info",
+        "Nombre": "Sincronización incorrecta: Hueso para herramientas lleno",
+        "Descripción": "",
+        "Procedimiento": "Lípere una ranura de herramienta"
+    },
+    {
+        "Código": "3040",
+        "Tipo": "Advertencia",
+        "Nombre": "Parada de emergencia",
+        "Descripción": "Unidad desactivada debido a parada de emergencia.",
+        "Procedimiento": "Reinicie la parada de emergencia"
+    },
+    {
+        "Código": "3050",
+        "Tipo": "Info",
+        "Nombre": "Reloj del sistema actualizado",
+        "Descripción": "El reloj del sistema ha sido actualizado.",
+        "Procedimiento": "N/A"
+    },
+    {
+        "Código": "3051",
+        "Tipo": "Error",
+        "Nombre": "Error del reloj del sistema",
+        "Descripción": "Lectura incorrecta de la hora desde el hardware Real Time Clock (RTC).",
+        "Procedimiento": "Cambie la batería de RTC."
+    },
+    {
+        "Código": "3052",
+        "Tipo": "Advertencia",
+        "Nombre": "Error de configuración de inicio remoto",
+        "Descripción": "Conflicio entre la configuración de inicio remoto de HW y SW.",
+        "Procedimiento": "Compruebe y verifique que el microinterruptor de HW coincide con la fuente de inicio seleccionada."
+    },
+    {
+        "Código": "3053",
+        "Tipo": "Info",
+        "Nombre": "Unidad conectada",
+        "Descripción": "Se ha conectado el accionamiento StepSync.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "3054",
+        "Tipo": "Info",
+        "Nombre": "Unidad desconectada",
+        "Descripción": "Se ha desconectado el accionamiento StepSync.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "3055",
+        "Tipo": "Advertencia",
+        "Nombre": "Error de configuración de modo",
+        "Descripción": "Generado cuando el modo seleccionado está configurado incorrectamente. Por ejemplo, configurar dos pernas con el mismo número de perno o el mismo canal, configuración de modo incompleta",
+        "Procedimiento": "Compruebe To-olstalk2 para conocer el error de configuración de modo"
+    },
+    {
+        "Código": "3056",
+        "Tipo": "Advertencia",
+        "Nombre": "No es posible empezar, faltan la herramienta o el accionamiento",
+        "Descripción": "Generado cuando falta una unidad o herramienta en un canal en uso.",
+        "Procedimiento": "Compruebe el Menú Canal en la HMI. Conecte la unidad o la herramienta perdida."
+    },
+    {
+        "Código": "3057",
+        "Tipo": "Info",
+        "Nombre": "No es posible empezar, el canal ya está en uso",
+        "Descripción": "Generado cuando un canal necesario está asignado a otra estación virtual.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "3058",
+        "Tipo": "Info",
+        "Nombre": "Sin modo seleccionado",
+        "Descripción": "",
+        "Procedimiento": "Seleccione modo"
+    },
+    {
+        "Codigo": "3059",
+        "Tipo": "Advertencia",
+        "Nombre": "Error de conexión al Gestor de Licencias de Atlas Copco",
+        "Descripción": "Indica que el controlador no ha podido conectar con el gestor local de licencias para obtener licencias.",
+        "Procedimiento": "Compruebe la red local. Si vuelve a fallar, realice el servicio del controlador."
+    },
+    {
+        "Codigo": "3084",
+        "Tipo": "Error",
+        "Nombre": "Error de tiempo de ejecución de Soft-PL",
+        "Descripción": "eCLR ha finalizado de manera incontrolada.",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "3150",
+        "Tipo": "Error",
+        "Nombre": "Incompatibilidad del IAM de software",
+        "Descripción": "El IAM es incompatible con el software instalado en el controlador.",
+        "Procedimiento": "Sustituya el IAM"
+    },
+    {
+        "Codigo": "3160",
+        "Tipo": "Error",
+        "Nombre": "No se ha podido activar el nuevo software instalado",
+        "Descripción": "Se ha producido un fallo durante la activación. Cuando se inicia el nuevo software instalado, se produce una vuelta al software previo que funcionaba. Esto ocurre cuando no se puede iniciar el software nuevo en tres intentos y solo durante la instalación de software.",
+        "Procedimiento": "Realice una exportación contacte con Atlas Copco para más ayuda. Apunte la versión de software que intenta instalar, así como la versión de software que funciona."
+    },
+    {
+        "Codigo": "3161",
+        "Tipo": "Error",
+        "Nombre": "Se ha iniciado en una partición del software no prevista",
+        "Descripción": "El controlador se ha iniciado en un lado del software y no en el lado previsto del software.",
+        "Procedimiento": "Apunte la información del software (en la página Inicio del controlador, seleccione Controlador > Software). Intente reiniciar el controlador y asegúrese de que funciona con el software correcto cuando se reinicie. Si el error persiste, realice una exportación y contacte con Atlas Copco."
+    },
+    {
+        "Codigo": "3500",
+        "Tipo": "Error",
+        "Nombre": "Error del administrador de licencias general",
+        "Descripción": "Detectada inconsistencia en el sistema de gestión de características utilizado.",
+        "Procedimiento": "Póngase en contacto con su representante de Atlas Copco."
+    },
+    {
+        "Codigo": "3501",
+        "Tipo": "Error",
+        "Nombre": "Error de sincronización del gestor de licencias",
+        "Descripción": "",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "3502",
+        "Tipo": "Info",
+        "Nombre": "Sincronización del administrador de licencias terminada",
+        "Descripción": "",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "3503",
+        "Tipo": "Advertencia",
+        "Nombre": "Gestor de licencias: otra fuente en uso",
+        "Descripción": "Otra fuente utiliza la licencia",
+        "Procedimiento": "Compruebe la asignacion de licencia"
+    },
+    {
+        "Codigo": "3504",
+        "Tipo": "Advertencia",
+        "Nombre": "Es necesario reiniciar el gestor de licencias",
+        "Descripción": "",
+        "Procedimiento": "Reinicie el administrador de licencias"
+    },
+    {
+        "Codigo": "3505",
+        "Tipo": "Info",
+        "Nombre": "Sincronización de licencia USB iniciada",
+        "Descripción": "",
+        "Procedimiento": ""
+    },
+    {
+        "Codigo": "3506",
+        "Tipo": "Error",
+        "Nombre": "Error de sincronizacion de licencia USB",
+        "Descripción": "",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "3507",
+        "Tipo": "Info",
+        "Nombre": "Sincronización de licencia USB realizada",
+        "Descripción": "",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "3508",
+        "Tipo": "Info",
+        "Nombre": "Una o mas de sus licencias estan a punto de caducar. Asegurese de tener un servidor de licencias configurado",
+        "Descripción": "",
+        "Procedimiento": "Actualice las licencias"
+    },
+    {
+        "Código": "3511",
+        "Tipo": "Advertencia",
+        "Nombre": "Una de sus licencias presenta una definicion de licencia diferente",
+        "Descripción": "Detectada inconsistencia en una licencia que se desea utilizar.",
+        "Procedimiento": "Pongase en contacto con su representante de Atlas Copco."
+    },
+    {
+        "Código": "3550",
+        "Tipo": "Advertencia",
+        "Nombre": "Falta la licencia",
+        "Descripción": "",
+        "Procedimiento": "Instale la licenia correcta"
+    },
+    {
+        "Código": "4010",
+        "Tipo": "Info",
+        "Nombre": "Herramienta bloqueada por entrada digital",
+        "Descripción": "La herramienta esta bloqueada por una señal de entrada digital.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4011",
+        "Tipo": "Info",
+        "Nombre": "Herramienta bloqueada por protocolo abierto",
+        "Descripción": "La herramienta ha sido bloqueada por protocolo abierto.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4012",
+        "Tipo": "Info",
+        "Nombre": "Herramienta bloqueada por bus de campo",
+        "Descripción": "La herramienta ha sido bloqueada por el bus de campo.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4013",
+        "Tipo": "Info",
+        "Nombre": "Herramienta bloqueada por el selector de bocas",
+        "Descripción": "La herramienta se bloquea cuando se desconecta el selector de bocas de la estacion virtual.",
+        "Procedimiento": "Desbloquee con desbloqueo maestro."
+    },
+    {
+        "Código": "4014",
+        "Tipo": "Info",
+        "Nombre": "Herramienta bloqueada por Soft-PLC",
+        "Descripción": "La señal Soft PLC bloqueo la herramienta.",
+        "Procedimiento": "Desbloquee con desbloqueo maestro."
+    },
+    {
+        "Código": "4015",
+        "Tipo": "Info",
+        "Nombre": "Aflojado desactivado",
+        "Descripción": "en el programa de apriete se ha desactivado el aflojado",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4016",
+        "Tipo": "Info",
+        "Nombre": "Apriete desactivado",
+        "Descripción": "",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4017",
+        "Evento": "Info",
+        "Nombre": "Afloje no configurado",
+        "Descripción": "El afloje no está configurado en el programa de apriete seleccionado.",
+        "Procedimiento": "Seleccionar un programa de apriete distinto"
+    },
+    {
+        "Código": "4020",
+        "Evento": "Info",
+        "Nombre": "Demasiados aprietes NOK",
+        "Descripción": "Se ha superado el número máximo de aprietes NOK consecutivos en el lote",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4025",
+        "Evento": "Info",
+        "Nombre": "No hay ningún programa de apriete seleccionado",
+        "Descripción": "No hay ningún programa de apriete seleccionado.",
+        "Procedimiento": "Seleccione el programa de apriete o la secuencia de grupos."
+    },
+    {
+        "Código": "4030",
+        "Evento": "Info",
+        "Nombre": "Secuencia de lote abortada",
+        "Descripción": "El proceso de ensamblaje se ha cancelado.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4031",
+        "Evento": "Info",
+        "Nombre": "Alcanzado el tiempo máximo para completar una secuencia de lote",
+        "Descripción": "",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4032",
+        "Evento": "Info",
+        "Nombre": "Alcanzado el tiempo máximo para completar el primer apriete",
+        "Descripción": "",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4035",
+        "Evento": "Info",
+        "Nombre": "Bloqueado por el control en línea",
+        "Descripción": "Herramienta bloqueada por identificación alternativo.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4040",
+        "Evento": "Info",
+        "Nombre": "Bloqueado por identificación alternativo",
+        "Descripción": "Programa de apriete asignado a varias bocas.",
+        "Procedimiento": "Programa de apriete asignado a varias bocas."
+    },
+    {
+        "Código": "4050",
+        "Evento": "Info",
+        "Nombre": "Configuración de boca no válida",
+        "Descripción": "Cuando se ejecuta un lote con el indicador Bloqueo de herramienta a la finalización de un lote, este evento se genera cuando el usuario presiona el gatillo.",
+        "Procedimiento": "Desbloquee con la señal Desbloquear herramienta al finalizar."
+    },
+    {
+        "Código": "4060",
+        "Evento": "Info",
+        "Nombre": "Herramienta bloqueada a la finalización de un lote",
+        "Descripción": "Indica que se ha activado el modo manual de la estación virtual",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4070",
+        "Evento": "Info",
+        "Nombre": "El proceso pasa a modo manual",
+        "Descripción": "Indica que se ha activado el modo automático de la estación virtual",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4071",
+        "Evento": "Info",
+        "Nombre": "El proceso pasa a modo automático",
+        "Descripción": "Indica que se ha activado el modo automático de la estación virtual",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4500",
+        "Evento": "Info",
+        "Nombre": "Resultado Error de accionamiento",
+        "Descripción": "Error de controlador interno o detección de ausencia de controlador",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4501",
+        "Evento": "Info",
+        "Nombre": "Resultado Reapriete",
+        "Descripción": "Se ha intentado apretar un perno ya apretado con la opción Detección de reapriete activada.",
+        "Procedimiento": ""
+    },
+    {
+        "Código": "4502",
+        "Tipo": "Info",
+        "Nombre": "Resultado Par de arranque suave bajo",
+        "Descripción": "El par de arranque suave está por debajo del nivel mínimo.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4503",
+        "Tipo": "Info",
+        "Nombre": "Resultado Par de arranque suave alto",
+        "Descripción": "El par de arranque suave está por encima del nivel máximo.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4504",
+        "Tipo": "Info",
+        "Nombre": "Resultado Par autorroscante alto",
+        "Descripción": "Se ha superado el nivel máximo de par autorroscante.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4505",
+        "Tipo": "Info",
+        "Nombre": "Resultado Par autorroscante bajo",
+        "Descripción": "El par de autorroscado está por debajo del límite mínimo.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4506",
+        "Tipo": "Info",
+        "Nombre": "Resultado Par de seguridad bajo",
+        "Descripción": "Se ha calculado automáticamente el valor de par para asegurarse de que el sensor de par está debidamente montado.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4507",
+        "Tipo": "Info",
+        "Nombre": "Resultado Par de aproximación alto",
+        "Descripción": "Se ha superado el nivel máximo de par de aproximación.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4508",
+        "Tipo": "Info",
+        "Nombre": "Resultado Angulo de aproximación alto",
+        "Descripción": "Se ha superado el nivel máximo de ángulo de aproximación.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4509",
+        "Tipo": "Info",
+        "Nombre": "Resultado Tiempo de aproximación alto",
+        "Descripción": "El tiempo de aproximación ha superado el límite máximo.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4510",
+        "Tipo": "Info",
+        "Nombre": "Resultado Tiempo de aproximación bajo",
+        "Descripción": "El tiempo de aproximación está por debajo del límite mínimo.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4511",
+        "Tipo": "Info",
+        "Nombre": "Resultado Par de aproximación bajo",
+        "Descripción": "El par de aproximación está por debajo del nivel mínimo.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4512",
+        "Tipo": "Info",
+        "Nombre": "Resultado Angulo de aproximación bajo",
+        "Descripción": "El ángulo de aproximación está por debajo del nivel mínimo.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4513",
+        "Tipo": "Info",
+        "Nombre": "Resultado Par final alto",
+        "Descripción": "Se ha superado el nivel máximo de par de etapa final.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4514",
+        "Tipo": "Info",
+        "Nombre": "Resultado Angulo final alto",
+        "Descripción": "Se ha superado el nivel máximo de ángulo de etapa final.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4515",
+        "Tipo": "Info",
+        "Nombre": "Resultado Par final bajo",
+        "Descripción": "El par de etapa final está por debajo del nivel mínimo.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4516",
+        "Tipo": "Info",
+        "Nombre": "Resultado Angulo final bajo",
+        "Descripción": "El ángulo de etapa final está por debajo del nivel mínimo.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4517",
+        "Tipo": "Info",
+        "Evento": "Resultado Tiempo de apriete excedido",
+        "Descripción": "Se ha superado el límite de tiempo de apriete. Para las estrategias de apriete generales, el tiempo de apriete máximo es de 30 segundos. Para múltiples etapas, el tiempo de apriete máximo depende del límite de tiempo máximo de la restricción de etapa. El código de error depende de la etapa de apriete.",
+        "Procedimiento": "Volver a realizar apriete."
+      },
+      {
+        "Código": "4518",
+        "Tipo": "Info",
+        "Evento": "Resultado Gatillo perdido",
+        "Descripción": "El gatillo de la herramienta se soltó antes de alcanzar el objetivo. Para estrategias de apriete generales, no se permite liberar el gatillo antes de haber finalizado la etapa de apriete. Para múltiples etapas, el error se muestra al perder el gatillo antes de alcanzar el objetivo en una etapa concreta.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4519",
+        "Tipo": "Info",
+        "Evento": "Pérdida prematura de par",
+        "Descripción": "La boca ha patinado en la tuerca.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4520",
+        "Tipo": "Info",
+        "Evento": "Resultado Objetivo alcanzado antes del paso final",
+        "Descripción": "Se ha alcanzado el par objetivo antes de la etapa final del programa de apriete.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4521",
+        "Tipo": "Info",
+        "Evento": "Resultado Par post view bajo",
+        "Descripción": "El par Post view está por debajo del nivel mínimo.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4522",
+        "Tipo": "Info",
+        "Evento": "Resultado Par post view alto",
+        "Descripción": "Se ha superado el nivel máximo de par Post view.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4523",
+        "Tipo": "Info",
+        "Evento": "Resultado Intervalo de par post view no alcanzado",
+        "Descripción": "Intervalo de par post view no alcanzado.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4524",
+        "Tipo": "Info",
+        "Evento": "Resultado Intervalo de compensación de par no alcanzado",
+        "Descripción": "No se ha alcanzado el ángulo de intervalo de compensación de par antes del fin de la aproximación.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4525",
+        "Tipo": "Info",
+        "Evento": "Resultado de movimiento de la herramienta excedido",
+        "Descripción": "Desde un estado detallado de apriete no correcto",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4526",
+        "Tipo": "Info",
+        "Evento": "Resultado Conflicto sensor SafetyCurrMon",
+        "Descripción": "Error de monitorización de corriente.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4527",
+        "Tipo": "Info",
+        "Evento": "Resultado de movimiento de la herramienta excedido",
+        "Descripción": "",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4528",
+        "Tipo": "Info",
+        "Nombre": "Resultado Angulo de inicio suave alto",
+        "Descripción": "El Angulo de inicio suave ha superado el nivel máximo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4529",
+        "Tipo": "Info",
+        "Nombre": "Resultado Angulo de inicio suave bajo",
+        "Descripción": "El Angulo de inicio suave está por debajo del nivel mínimo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4530",
+        "Tipo": "Info",
+        "Nombre": "Resultado Primer ángulo alto",
+        "Descripción": "El ángulo de primera etapa ha superado el nivel máximo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4531",
+        "Tipo": "Info",
+        "Nombre": "Resultado Primer ángulo bajo",
+        "Descripción": "El ángulo de primera etapa está por debajo del nivel mínimo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4532",
+        "Tipo": "Info",
+        "Nombre": "Resultado Primer par alto",
+        "Descripción": "El par de primera etapa ha superado el nivel máximo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4533",
+        "Tipo": "Info",
+        "Nombre": "Resultado Primer par bajo",
+        "Descripción": "El par de primera etapa está por debajo del nivel mínimo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4534",
+        "Tipo": "Info",
+        "Nombre": "Resultado Primer tiempo alto",
+        "Descripción": "El tiempo de primera etapa ha superado el nivel máximo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4535",
+        "Tipo": "Info",
+        "Nombre": "Resultado Primer tiempo bajo",
+        "Descripción": "El tiempo de primera etapa está por debajo del nivel mínimo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4536",
+        "Tipo": "Info",
+        "Nombre": "Resultado Tiempo final alto",
+        "Descripción": "El tiempo de etapa final ha superado el nivel máximo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4537",
+        "Tipo": "Info",
+        "Nombre": "Resultado Tiempo final bajo",
+        "Descripción": "El tiempo de etapa final está por debajo del nivel mínimo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4538",
+        "Tipo": "Info",
+        "Nombre": "Resultado Par de supervisión final bajo",
+        "Descripción": "Supervisión final No se ha alcanzado el par.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4539",
+        "Tipo": "Info",
+        "Nombre": "Resultado Tiempo de arranque suave alto",
+        "Descripción": "El tiempo de arranque suave ha superado el nivel máximo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4540",
+        "Tipo": "Info",
+        "Nombre": "Resultado Tiempo de arranque suave bajo",
+        "Descripción": "El tiempo de arranque suave está por debajo del nivel mínimo (cuarta etapa).",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4543",
+        "Tipo": "Info",
+        "Nombre": "Resultado monitorización del asiento alta",
+        "Descripción": "Solo llave. Monitor detectado, valor de asentamiento excedido.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4545",
+        "Tipo": "Info",
+        "Nombre": "Resultado Sin par residual",
+        "Descripción": "Solo llave. El par residual estaba por debajo del umbral.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4546",
+        "Tipo": "Info",
+        "Nombre": "Resultado Sobrevelocidad",
+        "Descripción": "Solo llave. El giro de la llave no ha podido medir el ángulo por una velocidad alta.",
+        "Procedimiento": ""
+      },
+      {
+        "Código": "4547",
+        "Tipo": "Info",
+        "Nombre": "Resultado Aflojado eficaz",
+        "Descripción": "Solo llave. La llave ha detectado un aflojé imprevisto.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "4548",
+        "Tipo": "Info",
+        "Nombre": "Resultado Final inferior al objetivo",
+        "Descripción": "El par final está por debajo del par objetivo fijado en el programa de apriete.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "4549",
+        "Tipo": "Info",
+        "Nombre": "El límite de tiempo de TurboTight se ha excedido",
+        "Descripción": "El límite de tiempo de TurboTight se ha excedido.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "4550",
+        "Tipo": "Info",
+        "Nombre": "Resultado Impulsos de aproximación alto",
+        "Descripción": "Se ha excedido el número máximo de impulsos de aproximación.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "4551",
+        "Tipo": "Info",
+        "Nombre": "Resultado Impulsos de aproximación bajo",
+        "Descripción": "Se ha completado la aproximación antes de alcanzar el número mínimo de impulsos de aproximación.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "4552",
+        "Tipo": "Info",
+        "Nombre": "Resultado Impulsos finales alto",
+        "Descripción": "Se ha excedido el número máximo de impulsos.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "4553",
+        "Tipo": "Info",
+        "Nombre": "Resultado Impulsos finales bajo",
+        "Descripción": "Se ha completado el apriete antes de alcanzar el número mínimo de impulsos.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "4554",
+        "Tipo": "Info",
+        "Nombre": "Corriente alta en la desconexión",
+        "Descripción": "La corriente en la desconexión ha superado el límite superior de corriente.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "4555",
+        "Tipo": "Info",
+        "Nombre": "Corriente baja en la desconexión",
+        "Descripción": "La corriente de desconexión medida se encontraba por debajo del límite inferior de corriente.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "4556",
+        "Tipo": "Info",
+        "Nombre": "Error de multietapa sin categorizar",
+        "Descripción": "Se ha producido un error en la configuración de múltiples etapas, a menudo junto con la validación de la herramienta.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "4557",
+        "Tipo": "Info",
+        "Nombre": "Sobrecarga de resultado",
+        "Descripción": "",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "5010",
+        "Tipo": "Advertencia",
+        "Nombre": "Valor de parámetro de programa de apriete no válido",
+        "Descripción": "El parámetro del programa de apriete seleccionado no es válido.",
+        "Procedimiento": "Compruebe la configuración del programa de apriete seleccionado para encontrar y cambiar el valor del parámetro."
+      },
+      {
+        "Codigo": "5020",
+        "Tipo": "Info",
+        "Nombre": "El gatillo principal no es la fuente de arranque activa",
+        "Descripción": "Generado cuando está configurado sólo para arrancar por empuje y el usuario presiona el gatillo principal. Se generará hasta que el usuario pulse el arranque por empuje.",
+        "Procedimiento": "Pulse el arranque por empuje para encender la herramienta."
+      },
+      {
+        "Codigo": "5030",
+        "Tipo": "Info",
+        "Nombre": "La complejidad del programa de apriete excede la capacidad de la herramienta",
+        "Descripción": "El programa de apriete seleccionado es demasiado complejo para la herramienta STB utilizada. La herramienta se bloqueará.",
+        "Procedimiento": "Reduzca la complejidad del programa de apriete o escoja un programa distinto."
+      },
+      {
+        "Codigo": "6010",
+        "Tipo": "Info",
+        "Nombre": "Accesorio conectado",
+        "Descripción": "El accesorio está conectado al controlador.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "6020",
+        "Tipo": "Info",
+        "Nombre": "Accesorio desconectado",
+        "Descripción": "El accesorio está desconectado del controlador.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "6021",
+        "Tipo": "Advertencia",
+        "Nombre": "Bus de campo desconectado",
+        "Descripción": "Sin comunicación con el bus de campo.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "6030",
+        "Tipo": "Advertencia",
+        "Nombre": "Colisión dirección accesorio",
+        "Descripción": "Hay dos o más accesorios conectados con la misma dirección.",
+        "Procedimiento": "Cambie la dirección del accesorio."
+      },
+      {
+        "Codigo": "6040",
+        "Tipo": "Advertencia",
+        "Nombre": "Error de comunicación con accesorio",
+        "Descripción": "Error intermitente de comunicación con el accesorio.",
+        "Procedimiento": "Compruebe los cables y los conectores."
+      },
+      {
+        "Codigo": "6041",
+        "Tipo": "Advertencia",
+        "Nombre": "Error de bus de campo",
+        "Descripción": "Error de comunicación con el bus de campo.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "6050",
+        "Tipo": "Info",
+        "Nombre": "Seleccionada boca incorrecta",
+        "Descripción": "Generado cuando no se selecciona una boca o la boca seleccionada es incorrecta.",
+        "Procedimiento": ""
+      },
+      {
+        "Codigo": "6090",
+        "Tipo": "Advertencia",
+        "Nombre": "No se pudo identificar el escáner de códigos de barras",
+        "Descripción": "Cuando no se encuentra un número de serie único.",
+        "Procedimiento": "Configure el dispositivo lector de códigos de barras."
+      },
+      {
+        "Codigo": "7010",
+        "Tipo": "Info",
+        "Nombre": "Texto de mensaje a visualizar",
+        "Descripción": "Evento general para visualizar mensajes.",
+        "Procedimiento": "Ninguno"
+      },
+      {
+        "Codigo": "8200",
+        "Tipo": "Info",
+        "Nombre": "No se ha podido abrir el puerto de serie",
+        "Descripción": "No se ha podido abrir el puerto de serie que se deseaba utilizar.",
+        "Procedimiento": "Compruebe las conexiones de puerto en serie."
+      },
+      {
+        "Codigo": "8214",
+        "Tipo": "Error",
+        "Nombre": "Error de coincidencia versión software herramienta",
+        "Descripción": "La compatibilidad de la versión de software EHMI no coincide con el controlador.",
+        "Procedimiento": "La versión del software de la herramienta."
+      }
+]
